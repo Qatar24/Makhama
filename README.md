@@ -1,4 +1,6 @@
-<img style="text-align: center;" width="494" height="227" alt="Logo-big" src="https://github.com/user-attachments/assets/fb46d097-ae6f-425c-b87c-c8dafb2e1a5a" />
+<img width="943" height="561" alt="Logo-big" src="https://github.com/user-attachments/assets/505d6a79-f191-433c-b50a-9aead3d04cf8" />
+
+
 
 
 # 🧹 Makhama | System Optimizer & Updater

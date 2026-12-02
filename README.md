@@ -1,6 +1,4 @@
-
-
-
+<p align="center"><img width="600" height="357" alt="Makhama" src="https://github.com/user-attachments/assets/9e07ae67-18ad-4833-a7c5-e32c0e5dd40b" /></p>
 
 # 🧹 Makhama | System Optimizer & Updater
 

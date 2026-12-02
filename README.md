@@ -1,4 +1,3 @@
-<img width="943" height="561" alt="Logo-big" src="https://github.com/user-attachments/assets/505d6a79-f191-433c-b50a-9aead3d04cf8" />
 
 
 
